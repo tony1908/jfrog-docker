@@ -1,0 +1,13 @@
+.DS_Store
+
+.tools/
+
+# Keep generated JFrog data out of source control if you later switch to bind mounts.
+artifactory/var/
+
+demo-maven/target/
+
+demo-docker/*.tar
+
+# Local secret overrides.
+.env.local

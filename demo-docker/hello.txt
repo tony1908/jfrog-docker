@@ -1,0 +1,1 @@
+Hello from a demo Docker image pushed to local JFrog Container Registry.
